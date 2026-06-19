@@ -18,7 +18,7 @@ function Friends() {
   };
 
   const getRequests = async () => {
-    const res = await fetch("http://localhost:5000/api/friends");
+    const res = await fetch("https://social-connect-backend-qqb0.onrender.com/api/friends");
     const data = await res.json();
     setRequests(data);
   };

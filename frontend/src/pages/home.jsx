@@ -5,21 +5,21 @@ function Home() {
   const [commentText, setCommentText] = useState("");
 
   const getPosts = async () => {
-    const res = await fetch("http://localhost:5000/api/posts");
+    const res = await fetch("https://social-connect-backend-qqb0.onrender.com/api/posts");
     const data = await res.json();
     setPosts(data);
   };
 
   const likePost = async (id) => {
-    await fetch(`http://localhost:5000/api/posts/like/${id}`, {
-      method: "PUT"
+    await fetch(`https://social-connect-backend-qqb0.onrender.com/api/posts/like/${id}`, {
+      method: "Ptp://localhost:5000/api/posts/comment/UT"
     });
 
     getPosts();
   };
 
   const addComment = async (id) => {
-    await fetch(`http://localhost:5000/api/posts/comment/${id}`, {
+    await fetch(`https://social-connect-backend-qqb0.onrender.com/api/posts/comment/${id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json"

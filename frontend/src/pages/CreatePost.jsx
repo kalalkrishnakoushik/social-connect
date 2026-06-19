@@ -6,7 +6,7 @@ function CreatePost() {
   const [imageUrl, setImageUrl] = useState("");
 
   const handleCreatePost = async () => {
-    const response = await fetch("http://localhost:5000/api/posts/create", {
+    const response = await fetch("https://social-connect-backend-qqb0.onrender.com/api/posts/create", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
