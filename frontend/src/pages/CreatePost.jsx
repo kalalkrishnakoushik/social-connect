@@ -6,17 +6,20 @@ function CreatePost() {
   const [imageUrl, setImageUrl] = useState("");
 
   const handleCreatePost = async () => {
-    const response = await fetch("https://social-connect-backend-qqb0.onrender.com/api/posts/create", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({
-        userName,
-        caption,
-        imageUrl
-      })
-    });
+    const response = await fetch(
+      "https://social-connect-backend-qqb0.onrender.com/api/posts/create",
+      {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+          userName,
+          caption,
+          imageUrl
+        })
+      }
+    );
 
     const data = await response.json();
     alert(data.message);

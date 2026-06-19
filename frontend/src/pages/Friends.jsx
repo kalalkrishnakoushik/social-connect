@@ -6,7 +6,7 @@ function Friends() {
   const [requests, setRequests] = useState([]);
 
   const sendRequest = async () => {
-    const res = await fetch("http://localhost:5000/api/friends/send", {
+    const res = await fetch("https://social-connect-backend-qqb0.onrender.com/api/friends/send", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ senderEmail, receiverEmail })
@@ -24,7 +24,7 @@ function Friends() {
   };
 
   const acceptRequest = async (id) => {
-    const res = await fetch(`http://localhost:5000/api/friends/accept/${id}`, {
+    const res = await fetch(`https://social-connect-backend-qqb0.onrender.com/api/friends/accept/${id}`, {
       method: "PUT"
     });
 

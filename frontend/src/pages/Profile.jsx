@@ -26,13 +26,9 @@ function Profile() {
       <hr />
 
       <p><strong>Email:</strong> kalalkrishnakoushik36@gmail.com</p>
-
       <p><strong>Project:</strong> Social Connect App</p>
-
       <p><strong>Total Posts:</strong> 5</p>
-
       <p><strong>Total Friends:</strong> 2</p>
-
       <p><strong>Status:</strong> Active User</p>
     </div>
   );

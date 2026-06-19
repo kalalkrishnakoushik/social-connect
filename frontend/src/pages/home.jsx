@@ -12,7 +12,7 @@ function Home() {
 
   const likePost = async (id) => {
     await fetch(`https://social-connect-backend-qqb0.onrender.com/api/posts/like/${id}`, {
-      method: "Ptp://localhost:5000/api/posts/comment/UT"
+      method: "PUT"
     });
 
     getPosts();

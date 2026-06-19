@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./App.css";
 
-import Home from "./pages/Home";
+import Home from "./pages/home";
 import Login from "./pages/login";
 import Register from "./pages/register";
 import CreatePost from "./pages/CreatePost";
@@ -18,15 +18,10 @@ function App() {
       <Navbar setPage={setPage} />
 
       {page === "home" && <Home />}
-
       {page === "register" && <Register />}
-
       {page === "login" && <Login />}
-
       {page === "create" && <CreatePost />}
-
       {page === "friends" && <Friends />}
-
       {page === "profile" && <Profile />}
     </div>
   );

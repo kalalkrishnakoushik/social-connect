@@ -1,4 +1,5 @@
 import { useState } from "react";
+import axios from "axios";
 
 function Login() {
   const [email, setEmail] = useState("");
@@ -6,22 +7,17 @@ function Login() {
 
   const handleLogin = async () => {
     try {
-      const response = await fetch("https://social-connect-backend-qqb0.onrender.com/api/auth/login", {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json"
-        },
-        body: JSON.stringify({
+      const res = await axios.post(
+        "https://social-connect-backend-qqb0.onrender.com/api/auth/login",
+        {
           email,
-          password
-        })
-      });
+          password,
+        }
+      );
 
-      const data = await response.json();
-      alert(data.message);
-
+      alert(res.data.message);
     } catch (error) {
-      alert(error.message);
+      alert(error.response?.data?.message || "Login failed");
     }
   };
 
@@ -34,7 +30,6 @@ function Login() {
         value={email}
         onChange={(e) => setEmail(e.target.value)}
       />
-
       <br /><br />
 
       <input
@@ -43,7 +38,6 @@ function Login() {
         value={password}
         onChange={(e) => setPassword(e.target.value)}
       />
-
       <br /><br />
 
       <button onClick={handleLogin}>Login</button>
