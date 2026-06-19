@@ -1,5 +1,5 @@
 const express = require("express");
-const Friend = require("../models/Friend");
+const Friend = require("../models/friend");
 
 const router = express.Router();
 
